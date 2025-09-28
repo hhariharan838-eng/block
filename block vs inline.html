@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Block vs Inline Elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: darkblue;
+    }
+
+    .block {
+      border: 2px solid green;
+      margin: 10px 0;
+      padding: 10px;
+      background-color: #e6ffe6;
+    }
+
+    .inline span {
+      border: 1px solid red;
+      padding: 3px;
+      background-color: #ffe6e6;
+      margin: 5px;
+    }
+
+    .title {
+      color: darkred;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Block vs Inline Elements</h1>
+
+  <h2 class="title">Block Level Elements</h2>
+  <div class="block">This is a &lt;div&gt; (block element)</div>
+  <p class="block">This is a &lt;p&gt; paragraph (block element)</p>
+  <h3 class="block">This is a &lt;h3&gt; heading (block element)</h3>
+
+  <h2 class="title">Inline Elements</h2>
+  <p class="inline">
+    This is some text with 
+    <span>&lt;span&gt;</span>, 
+    <span>&lt;strong&gt;</span>, 
+    <span>&lt;a&gt; link</span> 
+    — all are inline elements.
+  </p>
+</body>
+</html>
